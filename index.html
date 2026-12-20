@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MY SECRET BASE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <header>
+    <p class="badge">PRIVATE LOG // 2026</p>
+    <h1>練習用ホームページ</h1>
+    <p class="subtitle">好きなこと、行った場所、試したことの記録置き場。</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>SHELF / CATEGORIES</h2>
+      <ul class="tag-list">
+        <li><a href="#shelf-book">本の感想</a></li>
+        <li><a href="#shelf-movie">映画の感想</a></li>
+        <li><a href="#shelf-trip">お出かけ</a></li>
+        <li><a href="#shelf-food">ごはん</a></li>
+      </ul>
+    </section>
+
+    <!-- 本の感想 -->
+    <section class="card shelf-card" id="shelf-book">
+      <h2>本の感想</h2>
+      <article class="log-item">
+        <div class="log-meta">
+          <span class="date">2026-12-20</span>
+          <span class="category-tag">本の感想</span>
+        </div>
+        <p>秘密基地のサイトを立ち上げた。まずはここから少しずつ育てていく。</p>
+        <figure class="photo-block">
+          <img src="photo1.jpg" alt="写真" class="photo">
+          <figcaption class="caption">2026-12-20｜テスト撮影。いい感じに表示できた。</figcaption>
+        </figure>
+      </article>
+      <!-- ★ 本の感想を増やすときは、上の </article> のすぐ下へ -->
+    </section>
+
+    <!-- 映画の感想 -->
+    <section class="card shelf-card" id="shelf-movie">
+      <h2>映画の感想</h2>
+      <article class="log-item">
+        <div class="log-meta">
+          <span class="date">2026-12-20</span>
+          <span class="category-tag">映画の感想</span>
+        </div>
+        <p>2件目のメモ。気になった場所や試したことをここへ残していく。</p>
+        <figure class="photo-block">
+          <img src="photo2.jpg" alt="2枚目の写真" class="photo">
+          <figcaption class="caption">2026-12-20｜撮影場所やひとことメモ</figcaption>
+        </figure>
+      </article>
+      <!-- ★ 映画の感想を増やすときは、上の </article> のすぐ下へ -->
+    </section>
+
+    <!-- お出かけ -->
+    <section class="card shelf-card" id="shelf-trip">
+      <h2>お出かけ</h2>
+      <p class="shelf-empty">まだ記録はありません。</p>
+      <!-- ★ お出かけの <article class="log-item"> はここへ追加 -->
+    </section>
+
+    <!-- ごはん -->
+    <section class="card shelf-card" id="shelf-food">
+      <h2>ごはん</h2>
+      <p class="shelf-empty">まだ記録はありません。</p>
+      <!-- ★ ごはんの <article class="log-item"> はここへ追加 -->
+    </section>
+  </main>
+
+  <footer>
+    <p>練習用ホームページ</p>
+    <a href="#top" class="back-to-top">↑ 一番上へ戻る</a>
+  </footer>
+</body>
+</html>
